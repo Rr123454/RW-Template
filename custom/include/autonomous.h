@@ -1,5 +1,15 @@
 // Format: returnType functionName();
-
+// Format: returnType functionName();
 void exampleAuton();
-void exampleAuton2();
+void Right_Side7Wing();
+void Right_SAWP();
 void redGoalRush();
+void Right_Rush();
+void curve();
+void Left_curve();
+void Left_Side7Wing();
+void Right_7();
+void Left_7();
+void Right_7Wing();
+void moveF();
+void skills();
